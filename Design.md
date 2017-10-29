@@ -1,4 +1,4 @@
-![UML](https://image.ibb.co/cGNWT6/123.png)
+![UML](https://image.ibb.co/hKDoQm/123.png)
 
 Organization post events and provide some limitations.
 Volunteers and athletes will be able to register these events after administrator check it.
