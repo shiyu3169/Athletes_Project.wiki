@@ -1,1 +1,1 @@
-The weather search API is used on home page of the project. 
+The weather search API is used on home page of the project. The map API is going to be added in event page.
