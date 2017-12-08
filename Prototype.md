@@ -1,0 +1,1 @@
+There are three kinds of users in our application. Organization can create events, so volunteers and runners can RSVP.
