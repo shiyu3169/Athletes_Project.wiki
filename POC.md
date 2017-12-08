@@ -1,0 +1,1 @@
+The weather search API is used on home page of the project. 
