@@ -9,9 +9,8 @@
 
 1. test
 2. testing
-3. this is a test
 4. Shiyu
-5. Shiyu is a test
+
 
 **Feel free to create any new event or account to help test**
 
