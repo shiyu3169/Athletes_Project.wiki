@@ -1,6 +1,6 @@
 The weather search API is used on home page of the project. Any user can search current weather by entering city and state.
 
-the event search API is used on home page. Any user can search events posted in the website.
+The event search API is used on home page. Any user can search events posted in the website.
 
 After Searching, loggedin user can navigate to event detail page by clicking event name in searching result.
 
