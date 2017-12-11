@@ -33,23 +33,29 @@ Any user can check the detail of the events by clicking the searching result nam
 **A user views all domain objects related to the user.**
 
 Organizations can see all events created by them in profile -> events. 
+
 Volunteers and runners can see all the events they registered in profile.
+
 Vounteers and runners can check all events of an organization by following them and click their name in your own profile page.
 
 **A user views all other users related to the user.**
 
 Volunteers and runners can see all the organizations they followed in profile.
+
 Organization can see all the volunteers and runners registered their event in any event detail page
 
 **A user related to a domain object**
 
 Organization can create any new event
+
 Volunteer and runners can register to any event
 
 **A domain object related to another domain object.**
 
 An organization can have multiple events. 
+
 An event has one weather condition.
+
 A runner or volunteer can register many events.
 
 **An admin creates a user**
