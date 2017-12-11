@@ -17,7 +17,10 @@
 **A user related to another user.**
 
 Volunteers and Runners can register for evens posted by organization (click the event after searching to event detail page). 
+
 Runners and Volunteers can follow organizations (click the organization name after searching to view organization detail).
+
+Runner and volunteer can unfollow or cancel events in profile
 
 **A user searches for list of domain objects that match a criteria.**
 
