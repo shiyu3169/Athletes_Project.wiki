@@ -2,7 +2,7 @@
 
 1. Runner: runner runner
 2. Volunteer: volunteer volunteer
-3. organization: organization organization, organization2 organization2
+3. organization: organization organization
 4. administrator: admin admin
 
 ** Events to search ** 
@@ -12,6 +12,8 @@
 3. this is a test
 4. Shiyu
 5. Shiyu is a test
+
+**Feel free to create any new event or account to help test**
 
 **A user related to another user.**
 
