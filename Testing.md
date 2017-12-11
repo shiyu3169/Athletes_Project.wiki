@@ -68,7 +68,7 @@ Admin can check all users
 
 **An admin edits/updates a particular user**
 
-Admin can can't edit others' profile.
+Admin can't edit others' profile.
 
 This doesn't make sense to me to let admin edit user profile. If any user is illegal, admin can contact them by provided email. If email is not provided, admin has option to ban the user. However, editing user profile should be forbidden on front end.
 
