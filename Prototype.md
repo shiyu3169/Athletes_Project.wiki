@@ -28,3 +28,5 @@ If you login as organization, you can see all runners or volunteers registered y
 5. Shiyu is a test
 
 **Feel free to create any new account or event to help test**
+
+*there may be more accounts or events than I listed, because someone keeps playing my application :(
